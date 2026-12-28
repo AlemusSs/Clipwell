@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "0.0.8",
-  "publishedAt": "2026-11-17",
+  "version": "0.0.10",
+  "publishedAt": "2026-12-28",
   "platform": "win-x64",
-  "downloadUrl": "https://github.com/AlemusSs/Clipwell/releases/download/v0.0.8/ClipwellSetup.exe",
-  "releaseNotesUrl": "https://github.com/AlemusSs/Clipwell/releases/tag/v0.0.8",
-  "sha256": "f03187ad699060d782d5be508ac4861d4f0682d35f825f16fd1810c8bf75f9f7",
-  "size": 54606824
+  "downloadUrl": "https://github.com/AlemusSs/Clipwell/releases/download/v0.0.10/ClipwellSetup.exe",
+  "releaseNotesUrl": "https://github.com/AlemusSs/Clipwell/releases/tag/v0.0.10",
+  "sha256": "708531791a1e3470b45d29f75b56b6cb84bac6b7fa714cc47661e4bb14be4f83",
+  "size": 54601594
 }
